@@ -1,0 +1,64 @@
+import type { FC } from "react";
+import Link from "next/link";
+
+const HeaderSection: FC = () => {
+  return (
+    <section className="flex h-[80vh] w-full flex-col justify-center px-0 pt-44 leading-relaxed md:h-screen md:pt-16 lg:px-[70px] lg:pt-12 ">
+      <p
+        className="ml-1 hidden pb-3 text-sm text-accent md:block md:pb-7 md:text-base"
+        data-aos="fade-up"
+      >
+        Hi, my name is
+      </p>
+      <h1
+        className="pb-1 text-4xl font-semibold text-secondary md:mt-0 md:pb-4 md:text-5xl lg:text-6xl"
+        data-aos="fade-up"
+      >
+        Lucas Lim.
+      </h1>
+      <h1
+        className="pb-4 text-4xl font-semibold text-primary md:pb-8 md:text-5xl lg:text-6xl"
+        data-aos="fade-up"
+      >
+        I am a Senior Full-Stack Developer.
+      </h1>
+      <p
+        className="ml-1 hidden pb-3 text-sm text-accent md:block md:pb-7 md:text-base"
+        data-aos="fade-up"
+      >
+        Gmail:   lucaslim9729@gmail.com<br />
+        Address: Clementi Road, Singapore<br />
+      </p>
+      <p
+        className="w-full text-sm leading-relaxed text-primary md:w-[540px] md:text-base"
+        data-aos="zoom-in-up"
+      >
+        Results-oriented Project Manager and Full-Stack Developer
+        with 11+ years of experience delivering complex IT and software solutions.
+        Proven ability to manage multi-million-dollar project portfolios,
+        lead cross-functional teams, and drive operational efficiency through
+         innovative technologies. 
+        Skilled in web and cloud development, 
+         backend systems, API integration, and agile project delivery. 
+        Adept at solving technical challenges, mentoring teams, 
+        and ensuring high-quality deliverables.
+      </p>
+      <div
+        className="mt-10 text-sm md:mt-14"
+        data-aos="flip-up"
+        data-aos-duration="600"
+      >
+        <Link
+          className="rounded-[4px] border-2 border-accent px-7 py-5 text-accent transition-all duration-300 hover:bg-accent hover:bg-opacity-10"
+          href="/about"
+          // target="_blank"
+          rel="noreferrer"
+        >
+          <button>More</button>
+        </Link>
+      </div>
+    </section>
+  );
+};
+
+export default HeaderSection;
